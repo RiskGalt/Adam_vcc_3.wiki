@@ -1,10 +1,19 @@
 # Turbo Powered Skateboards Wiki
 
+### 📚 Documentation
+
+- [Description](Description)
+- [Installation](Installation)
+- [Usage](Usage)
+- [Contributing](Contributing)
+- [Credits](Credits)
+
+---
+
 Welcome to the Turbo Powered Skateboards project wiki.
 
-This wiki provides detailed documentation about the project including installation instructions, usage guidelines, and contributor information.
-
-Use the pages in this wiki to explore the project.
+This wiki explains the design, installation, and operation of high-performance turbo electric skateboards.
 
 <hr>
 <footer>&copy; 2026 Adam deCosta</footer>
+
